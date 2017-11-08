@@ -25,7 +25,7 @@ onnx.checker.check_model(model)
 onnx.helper.printable_graph(model.graph)
 ```
 ***
-<img width="200" alt="torch" src="https://github.com/ahmedhosny/modelhub/blob/master/docs/img/torch.png?raw=true">
+<img width="200" alt="torch" src="https://github.com/modelhub-ai/modelhub/blob/master/docs/img/torch.png?raw=true">
 
 Convert to pytorch model first then jump to the pytorch section. Use one of the following methods:
 
@@ -38,7 +38,7 @@ pytorch_model = load_lua('torch_model.t7')
 Method B: Use convert_torch_to_pytorch [source](https://github.com/clcarwin/convert_torch_to_pytorch)
 
 ***
-<img width="200" alt="torch" src="https://github.com/ahmedhosny/modelhub/blob/master/docs/img/pytorch.png?raw=true">
+<img width="200" alt="pytorch" src="https://github.com/modelhub-ai/modelhub/blob/master/docs/img/pytorch.png?raw=true">
 
 
 Export the model using torch.onnx.export. You must provide dummy input data. [source](http://pytorch.org/docs/master/onnx.html)
@@ -49,12 +49,12 @@ dummy_input = Variable(torch.randn(<tensor size>))
 torch.onnx.export(your_model, dummy_input, "onnx_model.proto", verbose=True)
 ```
 ***
-<img width="200" alt="torch" src="https://github.com/ahmedhosny/modelhub/blob/master/docs/img/caffe.png?raw=true">
+<img width="200" alt="caffe" src="https://github.com/modelhub-ai/modelhub/blob/master/docs/img/caffe.png?raw=true">
 
 Convert to caffe2 model first then jump to the caffe2 section. Use translators provided by Caffe2. [source](https://caffe2.ai/docs/caffe-migration.html#null__converting-from-caffe)
 
 ***
-<img width="200" alt="torch" src="https://github.com/ahmedhosny/modelhub/blob/master/docs/img/caffe2.jpg?raw=true">
+<img width="200" alt="caffe2" src="https://github.com/modelhub-ai/modelhub/blob/master/docs/img/caffe2.jpg?raw=true">
 
 Use the onnx_caffe2 library which is a Caffe2 implementation of ONNX. [source](https://github.com/onnx/onnx-caffe2/issues/3) 
 ```
@@ -67,7 +67,7 @@ onnx_graph = c2_onnx.caffe2_net_to_onnx_graph(c2_net)
 ```
 
 ***
-<img width="200" alt="torch" src="https://github.com/ahmedhosny/modelhub/blob/master/docs/img/cntk.png?raw=true">
+<img width="200" alt="cntk" src="https://github.com/modelhub-ai/modelhub/blob/master/docs/img/cntk.png?raw=true">
 
 Save the model directly with the appropriate format. [source](https://github.com/Microsoft/CNTK) 
 
