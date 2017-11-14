@@ -13,7 +13,9 @@ theano/lasagne | in the works..
 
 ## Notes to contributors: 
 
-* ONNX is still in early development so it might be the case that some operations in your model are not supported yet. Please consult the ONNX [repo](https://github.com/onnx/onnx) for the latest updates.
+* ONNX is still in early development so it might be the case that some operations in your model are not supported yet such as 3d operations. Please consult the ONNX [repo](https://github.com/onnx/onnx) for the latest updates.
+
+* Having trouble converting torch->pytorch or caffe->caffe2? If that is the case, we suggest rebuilding your architecture in pytorch/caffe2 followed by loading in the weights/biases.
 
 * Contributors are responsible for ensuring model integrity is intact when parsing from one platform to another or  to the ONNX protobuf - including accuracy and loss rates.
     * When parsing from one platform to another, rerun inference on data and ensure the performance matches that of your original model.
